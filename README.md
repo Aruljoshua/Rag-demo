@@ -16,7 +16,7 @@ In this project I have used `uv` to install, please feel free to use any package
 
 ## Clone the repository or Download as zip file
 
-`git clone https://github.com/akash-balakrishnan-22/RAG.git`
+`https://github.com/Aruljoshua/Rag-demo.git`
 
 ## Environment Setup
 
